@@ -10,69 +10,48 @@ I build and operate software for businesses through [Methamonkey](https://metham
 
 ### Languages
 
-![Languages](https://skillicons.dev/icons?i=rust,go,ts,js,kotlin,dart,php,py,java)
-
-Rust · Go · TypeScript · JavaScript · Kotlin · Dart · PHP · Python · Java · SQL
+![Languages](https://skillicons.dev/icons?i=rust,go,ts,js,kotlin,dart,php,py,java,swift)
 
 ### Web & mobile
 
 ![Web & mobile](https://skillicons.dev/icons?i=html,css,react,nextjs,vite,tailwind,wordpress,flutter,android)
 
-**Web** · HTML, CSS, React, Next.js, Vite, Tailwind CSS, WordPress  
-**Mobile & TV** · React Native, Expo, Flutter, Android, Jetpack Compose, Android TV
-
 ### Backend & databases
 
 ![Backend & databases](https://skillicons.dev/icons?i=nodejs,prisma,postgres,mysql,sqlite,redis)
-
-**Backend** · Node.js, Axum, Tokio, SQLx, Prisma  
-**Data** · PostgreSQL, PostGIS, MySQL, MariaDB, SQLite, Redis
 
 ### Cloud & developer tools
 
 ![Cloud & developer tools](https://skillicons.dev/icons?i=gcp,docker,linux,cloudflare,git,github,githubactions,vscode,figma,postman)
 
-**Infrastructure** · Google Cloud, Docker, Linux, Cloudflare, R2, OpenLiteSpeed, Caddy, business email services  
-**Development** · Git, GitHub, GitHub Actions, VS Code, Figma, Postman  
-**AI & integrations** · OpenAI API, n8n, WhatsApp Cloud API, Telegram Bot API, REST APIs, webhooks
+### AI & integrations
+
+![OpenAI, n8n, WhatsApp and Telegram](https://go-skill-icons.vercel.app/api/icons?i=openai,n8n,whatsapp,telegram)
 
 ## Most used languages
 
-| Language | Default rank | Default share | Dev rank | Dev share |
-| :--- | ---: | ---: | ---: | ---: |
-| <img src="https://skillicons.dev/icons?i=ts" width="20" height="20" alt=""> TypeScript | 1 | 57.84% | 1 | 52.85% |
-| <img src="https://skillicons.dev/icons?i=php" width="20" height="20" alt=""> PHP | 2 | 9.58% | 3 | 9.18% |
-| <img src="https://skillicons.dev/icons?i=css" width="20" height="20" alt=""> CSS | 3 | 7.83% | 4 | 7.31% |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="20" height="20" alt=""> SQL | 4 | 6.09% | 5 | 5.75% |
-| <img src="https://skillicons.dev/icons?i=rust" width="20" height="20" alt=""> Rust | 5 | 5.53% | 2 | 12.29% |
-| <img src="https://skillicons.dev/icons?i=dart" width="20" height="20" alt=""> Dart | 6 | 3.79% | 6 | 3.23% |
-| <img src="https://skillicons.dev/icons?i=prisma" width="20" height="20" alt=""> Prisma Schema | 7 | 2.99% | 7 | 2.86% |
-| <img src="https://skillicons.dev/icons?i=kotlin" width="20" height="20" alt=""> Kotlin | 8 | 2.10% | 9 | 1.62% |
-| <img src="https://skillicons.dev/icons?i=go" width="20" height="20" alt=""> Go | 9 | 1.81% | 8 | 2.45% |
-| <img src="https://skillicons.dev/icons?i=js" width="20" height="20" alt=""> JavaScript | 10 | 0.96% | 11 | 0.84% |
-| <img src="https://skillicons.dev/icons?i=java" width="20" height="20" alt=""> Java | 11 | 0.94% | 10 | 0.89% |
-| <img src="https://skillicons.dev/icons?i=py" width="20" height="20" alt=""> Python | 12 | 0.24% | 12 | 0.30% |
-| <img src="https://skillicons.dev/icons?i=bash" width="20" height="20" alt=""> Shell | 13 | 0.17% | 13 | 0.28% |
-| <img src="https://skillicons.dev/icons?i=sass" width="20" height="20" alt=""> SCSS | 14 | 0.10% | 14 | 0.10% |
-| <img src="https://skillicons.dev/icons?i=powershell" width="20" height="20" alt=""> PowerShell | 15 | 0.04% | 15 | 0.04% |
-| <img src="https://skillicons.dev/icons?i=html" width="20" height="20" alt=""> HTML | 16 | 0.01% | 16 | 0.01% |
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" width="20" height="20" alt=""> Batch | 17 | &lt;0.01% | 17 | &lt;0.01% |
+| Rank | Language | Default branches | Development |
+| ---: | :--- | ---: | ---: |
+| 1 | <img src="https://skillicons.dev/icons?i=ts" width="20" height="20" alt=""> TypeScript | 51.30% | 50.80% |
+| 2 | <img src="https://skillicons.dev/icons?i=rust" width="20" height="20" alt=""> Rust | 14.68% | 15.09% |
+| 3 | <img src="https://skillicons.dev/icons?i=php" width="20" height="20" alt=""> PHP | 8.40% | 8.20% |
+| 4 | <img src="https://skillicons.dev/icons?i=css" width="20" height="20" alt=""> CSS | 7.04% | 7.04% |
+| 5 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" width="20" height="20" alt=""> SQL | 5.52% | 5.51% |
+| 6 | <img src="https://skillicons.dev/icons?i=dart" width="20" height="20" alt=""> Dart | 3.40% | 3.56% |
+| 7 | <img src="https://skillicons.dev/icons?i=prisma" width="20" height="20" alt=""> Prisma Schema | 2.61% | 2.55% |
+| 8 | <img src="https://skillicons.dev/icons?i=go" width="20" height="20" alt=""> Go | 2.30% | 2.40% |
+| 9 | <img src="https://skillicons.dev/icons?i=kotlin" width="20" height="20" alt=""> Kotlin | 1.97% | 1.93% |
+| 10 | <img src="https://skillicons.dev/icons?i=js" width="20" height="20" alt=""> JavaScript | 0.85% | 0.86% |
+| 11 | <img src="https://skillicons.dev/icons?i=java" width="20" height="20" alt=""> Java | 0.82% | 0.80% |
+| 12 | <img src="https://skillicons.dev/icons?i=bash" width="20" height="20" alt=""> Shell | 0.47% | 0.56% |
+| 13 | <img src="https://skillicons.dev/icons?i=swift" width="20" height="20" alt=""> Swift | 0.30% | 0.29% |
+| 14 | <img src="https://skillicons.dev/icons?i=py" width="20" height="20" alt=""> Python | 0.21% | 0.27% |
+| 15 | <img src="https://skillicons.dev/icons?i=sass" width="20" height="20" alt=""> SCSS | 0.09% | 0.09% |
+| 16 | <img src="https://skillicons.dev/icons?i=powershell" width="20" height="20" alt=""> PowerShell | 0.03% | 0.03% |
+| 17 | <img src="https://skillicons.dev/icons?i=html" width="20" height="20" alt=""> HTML | 0.01% | 0.01% |
+| 18 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" width="20" height="20" alt=""> Batch | &lt;0.01% | &lt;0.01% |
 
-*December 11, 2026 · Estimated share of source bytes by file extension across 25 repositories. TSX counts as TypeScript. Both columns use one snapshot per repository.*
-
-## Development branches
-
-The **Dev** column uses the branch with the most commits ahead of `main` in each of 12 repositories. Elsewhere it uses the default branch. The five largest leads are shown below.
-
-| Project | Branch | Commits ahead |
-| :--- | :--- | ---: |
-| MethaPMS | `feature/rust-backend-migration` | 282 |
-| MethaPanel | `fix/wordpress-manager-reliability` | 81 |
-| MethaDB | `feat/server-b-safe-filters-v06` | 46 |
-| MethaInbox | `feature/rust-backend-migration` | 41 |
-| ZonaQ | `feature/zonaq-web-first-launch` | 38 |
-
-*Commits ahead measure divergence from main. They do not indicate merge readiness or recent commit frequency.*
+<!-- 2026-12-17 · Source bytes by extension. Development uses the furthest ahead branch containing the default HEAD, otherwise the default branch. -->
 
 ## Selected projects
 
